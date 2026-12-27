@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245" role="img" aria-labelledby="title desc">
+  <title id="title">Chris MINDER · AI and Agentic Security</title>
+  <desc id="desc">A silver-blue wordmark and lime slashes on deep plum with interlacing geometric lines inspired by Malaysian songket.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".35">
+      <stop stop-color="#100d24"/><stop offset=".52" stop-color="#241037"/><stop offset="1" stop-color="#24154d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7441ff" stop-opacity=".66"/><stop offset="1" stop-color="#280e4c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2=".12" y2="1">
+      <stop stop-color="#fdfcff"/><stop offset=".43" stop-color="#e8f5ff"/><stop offset="1" stop-color="#93caff"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" x2="1" y1="0" y2=".12">
+      <stop stop-color="#8965ff"/><stop offset=".32" stop-color="#65b8ff"/>
+      <stop offset=".51" stop-color="#d4f1ff"/><stop offset=".7" stop-color="#9166ff"/><stop offset="1" stop-color="#6143db"/>
+    </linearGradient>
+    <pattern id="weave" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M26 1 51 26 26 51 1 26Z M26 12 40 26 26 40 12 26Z M0 0 52 52M0 52 52 0" fill="none" stroke="#8ea2ff" stroke-width=".9"/>
+      <path d="m26 20 6 6-6 6-6-6z" fill="#deff90"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="edge"><rect x="580" width="620" height="245" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="245" rx="15" fill="url(#base)"/>
+  <ellipse cx="940" cy="128" rx="330" ry="265" fill="url(#glow)"/>
+  <rect x="580" width="620" height="245" fill="url(#weave)" opacity=".28" mask="url(#edge)"/>
+  <g fill="none" stroke="url(#ribbon)" stroke-width="2">
+    <path d="M625 266l198-198 147 147 252-252" opacity="0.28"/>
+    <path d="M632 266l198-198 147 147 252-252" opacity="0.36"/>
+    <path d="M639 266l198-198 147 147 252-252" opacity="0.43"/>
+    <path d="M646 266l198-198 147 147 252-252" opacity="0.51"/>
+    <path d="M653 266l198-198 147 147 252-252" opacity="0.58"/>
+    <path d="M660 266l198-198 147 147 252-252" opacity="0.66"/>
+    <path d="M667 266l198-198 147 147 252-252" opacity="0.73"/>
+    <path d="M674 266l198-198 147 147 252-252" opacity="0.81"/>
+    <path d="M681 266l198-198 147 147 252-252" opacity="0.88"/>
+    <path d="M688 266l198-198 147 147 252-252" opacity="0.95"/>
+    <path d="M635 -22l198 198 147-147 252 252" opacity="0.95"/>
+    <path d="M642 -22l198 198 147-147 252 252" opacity="0.88"/>
+    <path d="M649 -22l198 198 147-147 252 252" opacity="0.81"/>
+    <path d="M656 -22l198 198 147-147 252 252" opacity="0.75"/>
+    <path d="M663 -22l198 198 147-147 252 252" opacity="0.68"/>
+    <path d="M670 -22l198 198 147-147 252 252" opacity="0.61"/>
+    <path d="M677 -22l198 198 147-147 252 252" opacity="0.54"/>
+    <path d="M684 -22l198 198 147-147 252 252" opacity="0.47"/>
+    <path d="M691 -22l198 198 147-147 252 252" opacity="0.41"/>
+    <path d="M698 -22l198 198 147-147 252 252" opacity="0.34"/>
+  </g>
+  <g transform="translate(937 122)" stroke-linejoin="round">
+    <path d="M0-65 19-46 46-46 46-19 65 0 46 19 46 46 19 46 0 65-19 46-46 46-46 19-65 0-46-19-46-46-19-46Z" fill="#201038" stroke="#b7dcff" stroke-width="2"/>
+    <path d="M0-48 48 0 0 48-48 0Z M-34-34H34V34H-34Z" stroke="#90c5ff" fill="none" stroke-width="2"/>
+    <path d="M0-29 8-8 29 0 8 8 0 29-8 8-29 0-8-8Z" fill="#cdff64"/>
+  </g>
+  <path d="M72 137 98 66M99 137 125 66" stroke="#ceff63" stroke-width="11"/>
+  <text x="149" y="137" font-family="Arial,Helvetica,sans-serif" font-size="83" letter-spacing="-3.4" fill="url(#silver)">Chris <tspan font-weight="800">MINDER</tspan></text>
+  <text x="73" y="190" fill="#c9e6ff" font-size="22" font-weight="600" letter-spacing="5.4" font-family="Arial,Helvetica,sans-serif">AI &amp; AGENTIC SECURITY</text>
+</svg>
