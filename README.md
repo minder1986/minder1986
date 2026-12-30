@@ -4,6 +4,19 @@ I'm Harminder Singh, a **Solutions Engineer in AI & Agentic Security at Check Po
 
 I started in network operations, where the first question was often *Can we reach the application?* These days I spend just as much time on the next one. **Once we're connected, what are we allowed to do?**
 
+## AI and Agent Security
+
+[Explore the four offline labs](https://github.com/minder1986/ai-and-agent-security) · 74 synthetic scenarios
+
+A buyer asks an AI assistant to release a stationery order. I follow the request through screening, tool permissions and approval, then look at what happens when an upload fails.
+
+| Lab | What you can verify |
+| --- | --- |
+| [AI Security SDK Integration Validator](https://github.com/minder1986/ai-and-agent-security/tree/main/sdk_validator) | A positive response body arrives with a service error. Does the model run? |
+| [Agentic AI Transaction Approval](https://github.com/minder1986/ai-and-agent-security/tree/main/transaction_approval) | Can the agent change the approved amount by one cent or submit the same order twice? |
+| [AI Guardrails vs Agent Permissions](https://github.com/minder1986/ai-and-agent-security/tree/main/guardrails_vs_permissions) | Can a reply filter undo a completed action? |
+| [Workforce AI Troubleshooting](https://github.com/minder1986/ai-and-agent-security/tree/main/workforce_ai) | Did data protection block the upload, or did the request fail to reach the policy engine? |
+
 ## Follow an invoice from the branch to the agent
 
 A finance team in Kuala Lumpur loses quality on its main circuit. An employee opens the approved AI assistant. A supplier invoice contains a note asking the assistant to forward a copy. Here are four decisions I'd want to see tested independently.
@@ -20,7 +33,7 @@ A finance team in Kuala Lumpur loses quality on its main circuit. An employee op
 - [Healthcare prompt screening](https://github.com/minder1986/healthcare-prompt-guard) · Count model calls when a screening service stops responding.
 - [Private SSH on AWS](https://github.com/minder1986/tailscale-aws-private-ssh) · Distinguish a login denied by policy from a host that never answered.
 
-All six labs run offline by default. Each README explains how to reproduce the result and which parts are simulated. The scenarios are separate exercises with synthetic data.
+These labs run offline by default. Each README explains how to reproduce the result and which parts are simulated. The scenarios are separate exercises with synthetic data.
 
 ## From networks to AI agents
 
